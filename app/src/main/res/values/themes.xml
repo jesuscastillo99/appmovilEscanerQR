@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Itabec_comprobaciones" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Color de la barra de estado (donde está la hora, batería, etc.) -->
+        <item name="android:statusBarColor">#AB0033</item>
+
+        <!-- Iconos claros (hora, batería, etc.) -->
+        <item name="android:windowLightStatusBar">false</item>
+
+
+    </style>
+
+</resources>

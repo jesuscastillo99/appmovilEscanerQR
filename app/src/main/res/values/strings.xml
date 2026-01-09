@@ -1,0 +1,42 @@
+<resources>
+
+    <!-- LOGIN-->
+
+    <string name="app_name">itabec_comprobaciones</string>
+    <string name="txt_lo_iniciosesion">Inicio de sesión</string>
+    <string name="txt_lo_iniciosesion_desc">Título de la pantalla: Inicio de sesión</string>
+    <string name="txt_lo_usuario">Usuario:</string>
+    <string name="txt_lo_contrasena">Contraseña:</string>
+    <string name="txt_lo_ingresausuario">Ingresa tu usuario</string>
+    <string name="txt_lo_ingresacontrasena">Ingresa tu contraseña</string>
+    <string name="txt_lo_iniciarsesion">Iniciar sesión</string>
+
+    <!--INICIO -->
+
+    <string name="txt_in_usuario">Usuario:</string>
+    <string name="txt_in_programa">Programa:</string>
+    <string name="txt_in_capturar">Capturar</string>
+    <string name="txt_in_avancep">Avance Programa</string>
+    <string name="txt_in_totalu">Total Usuario:</string>
+
+    <!--CAPTURAR -->
+
+    <string name="txt_ca_escanear">Capturar</string>
+
+    <!--CAPTURAR QR -->
+
+    <string name="txt_caqr_escanear">Escanear QR</string>
+
+    <!--CARGADO -->
+
+    <string name="txt_car_cargar">Volver a cargar</string>
+
+    <!--FOTO -->
+
+    <string name="txt_fo_tomarfoto">Tomar foto</string>
+    <string name="txt_fo_voltearcam">Cambiar camara</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+</resources>

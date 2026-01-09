@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">nasitabec.tamaulipas.gob.mx</domain>
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="user" />   <!-- Aceptar certificados no confiables -->
+        </trust-anchors>
+    </domain-config>
+</network-security-config>
